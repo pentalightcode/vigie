@@ -14,7 +14,10 @@ Ensuite, dans cet ordre :
 - `PROGRESS.md` mis à jour après chaque résultat significatif, pas après coup en bloc.
 - Discipline de déploiement stricte : grouper les changements liés, vérifier en local (`flutter analyze`, `firebase deploy --only firestore --dry-run`), ne jamais déployer après chaque micro-modification.
 - Transparence totale, y compris sur ses propres erreurs, surtout celles que personne n'a encore remarquées.
+- Avant tout commit/push : relire `git status`/`git diff` réellement (jamais un `git add -A` en confiance aveugle), vérifier l'absence de secret dans le contenu, et ne jamais pousser sans confirmation explicite de Tobie sauf urgence qu'il a lui-même autorisée dans l'échange.
 
 **Conventions de code** (détail en section 6 de `HANDOVER.md`) : identifiants en français dans tout le code (`nomCodeDossier`, pas `caseCodeName`), commentaires rares et uniquement sur le "pourquoi" jamais le "quoi", datés et contextualisés.
+
+**Un autre agent lit ce même contenu au format `AGENTS.md`** (lu par Antigravity, Cursor, Windsurf et la plupart des outils non-Claude) — les deux fichiers doivent rester en miroir, mettre à jour l'un implique de mettre à jour l'autre.
 
 Ce fichier reste volontairement court — il ne duplique pas `HANDOVER.md`, il y renvoie.
